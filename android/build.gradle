@@ -12,6 +12,10 @@ buildscript {
 apply plugin: 'com.android.library'
 apply plugin: 'kotlin-android'
 
+ext {
+    androidxAppCompatVersion = project.hasProperty('androidxAppCompatVersion') ? rootProject.ext.androidxAppCompatVersion : '1.7.0'
+}
+
 android {
     namespace "bolt.permission.capacitor"
     compileSdk 36
@@ -52,6 +56,7 @@ dependencies {
     // by `npx cap sync`. This matches the official Capacitor plugin template;
     // the plugin module is never built standalone.
     implementation project(':capacitor-android')
+    implementation "androidx.appcompat:appcompat:$androidxAppCompatVersion"
     implementation "org.jetbrains.kotlin:kotlin-stdlib"
     testImplementation "junit:junit:4.13.2"
     androidTestImplementation "androidx.test.ext:junit:1.1.5"
