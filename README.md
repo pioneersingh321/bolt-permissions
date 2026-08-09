@@ -24,7 +24,10 @@ A feature-rich, Play-Store compliant Capacitor plugin for managing dynamic runti
 ## 📦 Installation
 
 ```bash
-# Install locally from your Capacitor app directory
+# Install directly from GitHub repository
+npm install https://github.com/pioneersingh321/bolt-permissions.git
+
+# Or install locally from your app directory
 npm install ../permission
 
 # Sync native project
